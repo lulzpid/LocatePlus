@@ -1,7 +1,5 @@
 login_details.txt
 *.csv
 *.exe
-LocatePlus_log.txt
-LocatePlus_Error.txt
 __pycache__/
 .DS_Store
