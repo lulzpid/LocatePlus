@@ -1,5 +1,9 @@
 # LocatePlus
 
+<p align="center">
+  <img src="assets/locateplus-logo.png" alt="LocatePlus" width="280">
+</p>
+
 Automate residential LocatePlus phone lookups from CSV with Selenium.
 
 ## What is LocatePlus?
